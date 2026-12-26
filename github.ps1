@@ -1,3 +1,5 @@
+#.\github.ps1をpowershellで実行
+
 Set-Location $PSScriptRoot
 
 # GitHub CLIにログイン済みか確認し、未ログインならブラウザ認証を開始する
