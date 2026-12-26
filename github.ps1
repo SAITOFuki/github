@@ -21,5 +21,5 @@ $remotes = git remote
 if ($remotes -contains "origin") {
     git push -u origin HEAD
 } else {
-    gh repo create --source=. --private --push
+    gh repo create --source=. --public --push
 }
