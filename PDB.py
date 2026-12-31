@@ -67,6 +67,8 @@ def search_entries(organism: str, protein: str, method: str) -> list:
 
     try:
         with urlopen(request, timeout=30) as response:
+            if response.status == 204:
+                return []
             search_data = json.loads(response.read().decode("utf-8"))
     except (HTTPError, URLError, TimeoutError) as error:
         raise SystemExit(f"RCSB PDBの検索に失敗しました: {error}") from error

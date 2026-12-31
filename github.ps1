@@ -1,4 +1,7 @@
-#.\github.ps1をpowershellで実行
+"""
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\github.ps1
+"""
 
 Set-Location $PSScriptRoot
 
